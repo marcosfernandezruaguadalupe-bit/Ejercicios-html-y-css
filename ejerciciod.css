@@ -1,0 +1,35 @@
+.fondo-imagen {
+  width: 650px;
+  height: 480px;
+  background-image: url("pinguinos.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+table {
+  width: 78%;
+  border: 2px outset #808080;
+  border-spacing: 2px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 0.8em;
+}
+
+th {
+  background-color: #ffffff;
+  border: 1px inset #808080;
+  padding: 4px;
+  text-align: center;
+  font-weight: bold;
+}
+
+td {
+  width: 50%;
+  background-color: #ffff99; 
+  border: 1px inset #808080;
+  padding: 4px;
+  text-align: center;
+  font-weight: bold;
+}

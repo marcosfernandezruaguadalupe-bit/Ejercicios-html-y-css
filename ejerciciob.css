@@ -1,0 +1,38 @@
+.contenedor {
+  background-color: #777777;
+  padding: 15px 25px;
+  width: fit-content;
+}
+
+.contenedor p {
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+.negro { 
+  color: #000000; 
+}
+
+.blanco { 
+  color: #FFFFFF; 
+}
+
+.rojo { 
+  color: #FF0000; 
+}
+
+.verde { 
+  color: #00FF00; 
+}
+
+.azul { 
+  color: #0000FF; 
+}
+
+.amarillo { 
+  color: #FFFF00; 
+}
+
+.morado { 
+  color: #FF00FF; 
+}

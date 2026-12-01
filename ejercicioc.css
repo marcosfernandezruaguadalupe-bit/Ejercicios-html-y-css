@@ -1,0 +1,45 @@
+table {
+  width: 100%;
+  border: 2px outset #808080;
+  border-spacing: 2px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+
+caption {
+  font-size: 0.7em;
+  margin-bottom: 4px;
+}
+
+td {
+  width: 33.33%;
+  padding: 5px;
+  border: 1px solid #f0f0f0;
+  text-align: center;
+}
+
+
+.celda1 {
+  background-color: #90ee90; 
+}
+
+.celda2 {
+  background-color: #66ffff; 
+  text-align: left;
+  vertical-align: middle;
+}
+
+.celda-roja {
+  color: #cc0000;
+  border-color: #ffe6e6;
+}
+
+.celda4, .celda7 {
+  background-color: #ffffff;
+}
+
+.celda6 {
+  background-color: #f48cf4; 
+  text-align: right;
+  vertical-align: bottom;
+}
